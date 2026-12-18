@@ -53,6 +53,8 @@
 | [**Trading Journal**](https://github.com/zinmin-me/trading-journal) | Trading journal & performance analytics: trades/executions, P&L and R-multiple analytics, playbook, psychology tracking, CSV import, private chart uploads | Next.js 16 · React 19 · NestJS 11 · PostgreSQL 17 · TypeORM · Cloudflare R2 · Docker |
 | [**Notes App**](https://github.com/zinmin-me/notes-app) | Production-style notes system: JWT + refresh-token rotation, role-based auth, server-side paging/search, dark mode | Vue 3 · Pinia · Tailwind · ASP.NET Core 8 · Dapper · Clean Architecture |
 | [**Price Action Bot**](https://github.com/zinmin-me/price_action_bot-main) | Multi-user MetaTrader 5 trading bot controlled from Telegram, with pluggable strategies and AI analysis | Python · MT5 API · Telegram Bot API |
+| **HR Training** 🔒 | HR training management system with N-tier architecture (BLL / DAL / VO), WCF service layer, Windows Service and IIS hosting, plus admin and user installers | C# · .NET Framework · ASP.NET · WCF · SQL Server |
+| **Shoppy Me** 🔒 | E-commerce web application with product catalog and category / sub-category filtering | Laravel · PHP · Blade · Tailwind CSS · Vite |
 
 Earlier client work (2020–2023, archived): [Mandalay Trade](https://github.com/zinmin-me/Mandalay_Trade) e-commerce (Laravel + Flutter) · [Construction Operations](https://github.com/zinmin-me/ConstructionOperation_Android) field app (Flutter + SQL Server) · [PAHG Group](https://github.com/zinmin-me/PAHG_GROUP) · [Asia Brightway](https://github.com/zinmin-me/Asia_Brightway)
 
