@@ -49,7 +49,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Nexus LMS**](https://github.com/zinmin-me/nexus_lms)<br><sub>public edition of ULearn Academy</sub> | Learning management system with courses, ratings, real-time features and large-file uploads; architected for a future AI learning assistant | Next.js · NestJS · PostgreSQL · TypeORM · Socket.io · PM2 · Nginx |
+| [**Tradeon — Trading Journal**](https://github.com/zinmin-me/trading-journal) | Trading journal & performance analytics: trades/executions, P&L and R-multiple analytics, playbook, psychology tracking, CSV import, private chart uploads | Next.js 16 · React 19 · NestJS 11 · PostgreSQL 17 · TypeORM · Cloudflare R2 · Docker | | [**Nexus LMS**](https://github.com/zinmin-me/nexus_lms)<br><sub>public edition of ULearn Academy</sub> | Learning management system with courses, ratings, real-time features and large-file uploads; architected for a future AI learning assistant | Next.js · NestJS · PostgreSQL · TypeORM · Socket.io · PM2 · Nginx |
 | [**Notes App**](https://github.com/zinmin-me/notes-app) | Production-style notes system: JWT + refresh-token rotation, role-based auth, server-side paging/search, dark mode | Vue 3 · Pinia · Tailwind · ASP.NET Core 8 · Dapper · Clean Architecture |
 | [**CRUD + Docker + CI/CD**](https://github.com/zinmin-me/CRUD_Docker_CICD) | Full-stack app containerised end-to-end with an automated GitHub Actions deploy pipeline | Next.js · NestJS · PostgreSQL · Docker Compose · Nginx · GitHub Actions |
 | [**Price Action Bot**](https://github.com/zinmin-me/price_action_bot-main) | Multi-user MetaTrader 5 trading bot controlled from Telegram, with pluggable strategies and AI analysis | Python · MT5 API · Telegram Bot API |
