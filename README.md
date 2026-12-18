@@ -1,41 +1,47 @@
-<h1 align="center">Hi, I'm Zin Min 👋</h1>
-<h3 align="center">Full-Stack Developer · 6+ years building web apps, APIs and automation</h3>
+<h1 align="center">Hi, I'm Zin Min Oo 👋</h1>
+<h3 align="center">Senior Full Stack Developer · 6+ years · Bangkok, Thailand</h3>
 
 <p align="center">
-  <a href="https://zinmin.me"><img src="https://img.shields.io/badge/Portfolio-zinmin.me-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://zinmin-me.github.io/portfolio"><img src="https://img.shields.io/badge/Portfolio-zinmin--me.github.io-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/z-m-o"><img src="https://img.shields.io/badge/LinkedIn-z--m--o-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:zmin9720@gmail.com"><img src="https://img.shields.io/badge/Email-zmin9720%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:zinmin.dev@gmail.com"><img src="https://img.shields.io/badge/Email-zinmin.dev%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
 ### 🧑‍💻 About me
 
-- Full-stack developer with **6+ years** shipping production web apps for businesses in construction, trading, HR and e-learning
-- Comfortable across the stack: **Next.js / React / Vue** on the front, **NestJS / ASP.NET Core** on the back, **PostgreSQL / SQL Server** underneath
-- I care about clean architecture, typed code, and shipping with **Docker + CI/CD**
-- Also build **workflow automation** (n8n, Supabase, Telegram bots) and **algorithmic trading tools** (Python, MQL5)
+- **Senior Full Stack Developer** with 6+ years building web, enterprise and mobile applications with **.NET, React/Next.js, NestJS, Laravel and Flutter**
+- Most recently at **CJT Industry (Bangkok)**: designed and built a full ERP system (React · NestJS · PostgreSQL), led its architecture, Docker deployment and Azure infrastructure, and mentored junior developers
+- Previously **Project Leader at Asia Brightway IT** (Mandalay), leading a team of five on ASP.NET Core, Laravel and Flutter projects
+- Work daily with **AI-augmented development** — Claude Code, Cursor, GitHub Copilot, OpenAI and Gemini APIs
+- **BSc (Hons) Information Technology, First Class** — Teesside University (UK), studied at MDIS Singapore
 
 ### 🛠️ Tech stack
 
 **Frontend** &nbsp;
 ![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Vue](https://img.shields.io/badge/Vue_3-35495E?logo=vuedotjs&logoColor=4FC08D)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?logo=mui&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 
 **Backend** &nbsp;
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
-![.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET_Core-512BD4?logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?logo=socketdotio&logoColor=white)
 
 **Data & DevOps** &nbsp;
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
 
@@ -43,10 +49,12 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Nexus LMS**](https://github.com/zinmin-me/nexus_lms) | Learning management platform with courses, ratings, real-time features and large-file uploads, deployed with PM2 + Nginx | Next.js 16 · React 19 · NestJS 11 · PostgreSQL · TypeORM · Socket.io |
+| [**ULearn Academy**](https://github.com/zinmin-me/nexus_lms) | Learning management system with courses, ratings, real-time features and large-file uploads; architected for a future AI learning assistant | Next.js · NestJS · PostgreSQL · TypeORM · Socket.io · PM2 · Nginx |
 | [**Notes App**](https://github.com/zinmin-me/notes-app) | Production-style notes system: JWT + refresh-token rotation, role-based auth, server-side paging/search, dark mode | Vue 3 · Pinia · Tailwind · ASP.NET Core 8 · Dapper · Clean Architecture |
-| [**CRUD + Docker + CI/CD**](https://github.com/zinmin-me/CRUD_Docker_CICD) | Full-stack CRUD app containerised end-to-end with an automated GitHub Actions deploy pipeline | Next.js · NestJS · PostgreSQL · Docker Compose · Nginx · GitHub Actions |
+| [**CRUD + Docker + CI/CD**](https://github.com/zinmin-me/CRUD_Docker_CICD) | Full-stack app containerised end-to-end with an automated GitHub Actions deploy pipeline | Next.js · NestJS · PostgreSQL · Docker Compose · Nginx · GitHub Actions |
 | [**Price Action Bot**](https://github.com/zinmin-me/price_action_bot-main) | Multi-user MetaTrader 5 trading bot controlled from Telegram, with pluggable strategies and AI analysis | Python · MT5 API · Telegram Bot API |
+
+Earlier client work (2020–2023, archived): [Mandalay Trade](https://github.com/zinmin-me/Mandalay_Trade) e-commerce (Laravel + Flutter) · [Construction Operations](https://github.com/zinmin-me/ConstructionOperation_Android) field app (Flutter + SQL Server) · [PAHG Group](https://github.com/zinmin-me/PAHG_GROUP) · [Asia Brightway](https://github.com/zinmin-me/Asia_Brightway)
 
 ### 📊 GitHub stats
 
@@ -57,4 +65,4 @@
 
 ---
 
-<p align="center">💼 Open to full-stack developer roles (remote or on-site) — feel free to reach out!</p>
+<p align="center">💼 Open to Senior / Full Stack Developer roles — remote or in Bangkok. Feel free to reach out!</p>
