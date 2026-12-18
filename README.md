@@ -49,8 +49,8 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Tradeon — Trading Journal**](https://github.com/zinmin-me/trading-journal) | Trading journal & performance analytics: trades/executions, P&L and R-multiple analytics, playbook, psychology tracking, CSV import, private chart uploads | Next.js 16 · React 19 · NestJS 11 · PostgreSQL 17 · TypeORM · Cloudflare R2 · Docker |
-| [**Nexus LMS**](https://github.com/zinmin-me/nexus_lms)<br><sub>public edition of ULearn Academy</sub> | Learning management system with courses, ratings, real-time features and large-file uploads; architected for a future AI learning assistant | Next.js · NestJS · PostgreSQL · TypeORM · Socket.io · PM2 · Nginx |
+| [**LMS**](https://github.com/zinmin-me/nexus_lms) | Learning management system with courses, ratings, real-time features and large-file uploads; architected for a future AI learning assistant | Next.js · NestJS · PostgreSQL · TypeORM · Socket.io · PM2 · Nginx |
+| [**Trading Journal**](https://github.com/zinmin-me/trading-journal) | Trading journal & performance analytics: trades/executions, P&L and R-multiple analytics, playbook, psychology tracking, CSV import, private chart uploads | Next.js 16 · React 19 · NestJS 11 · PostgreSQL 17 · TypeORM · Cloudflare R2 · Docker |
 | [**Notes App**](https://github.com/zinmin-me/notes-app) | Production-style notes system: JWT + refresh-token rotation, role-based auth, server-side paging/search, dark mode | Vue 3 · Pinia · Tailwind · ASP.NET Core 8 · Dapper · Clean Architecture |
 | [**Price Action Bot**](https://github.com/zinmin-me/price_action_bot-main) | Multi-user MetaTrader 5 trading bot controlled from Telegram, with pluggable strategies and AI analysis | Python · MT5 API · Telegram Bot API |
 
